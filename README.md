@@ -8,10 +8,10 @@
 </p>
 
 <p align="center">
-  <a href="https://lakshya-maheshwari.vercel.app"><img src="https://img.shields.io/badge/portfolio-lakshya--maheshwari.vercel.app-ff5da8?style=for-the-badge&labelColor=1b1a55" alt="Portfolio: lakshya-maheshwari.vercel.app" /></a>
-  <a href="https://x.com/lakshya_0099"><img src="https://img.shields.io/badge/X-@lakshya__0099-7cf2c2?style=for-the-badge&logo=x&logoColor=white&labelColor=1b1a55" alt="X: @lakshya_0099" /></a>
+  <a href="https://lakshya-maheshwari.vercel.app"><img src="assets/btn-portfolio.png" width="340" alt="Visit my portfolio: lakshya-maheshwari.vercel.app" /></a>
+  <a href="https://x.com/lakshya_0099"><img src="assets/btn-x.png" width="261" alt="Say hi on X: @lakshya_0099" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=luckshayisok&color=ffe66b&style=flat" alt="Stalker count" />
+  <img src="https://komarev.com/ghpvc/?username=luckshayisok&color=ff5da8&style=for-the-badge&label=profile%20views" alt="Profile views" />
 </p>
