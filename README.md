@@ -13,5 +13,9 @@
 </p>
 
 <p align="center">
+  <a href="https://lakshya-maheshwari.vercel.app/#memes"><img src="assets/meme-break.png" width="840" alt="Meme break: building with LLMs, as told by CJ. Four GTA San Andreas memes: every debugging session (Oye ChatGPT), the model got it right first try so CJ photographs the proof, waiting on a rate-limited API under a DELAY sign, and waking at 7:50 with a demo at 8." /></a>
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=luckshayisok&color=ff5da8&style=for-the-badge&label=profile%20views" alt="Profile views" />
 </p>
