@@ -58,7 +58,7 @@ text { font-family: 'Brico', 'Arial Black', sans-serif; }
 <g>
 <rect x="398" y="398" width="404" height="58" rx="16" fill="#1b1a55"/>
 <rect x="392" y="392" width="404" height="58" rx="16" fill="#1b1a55" stroke="#ffffff" stroke-width="3"/>
-<text x="412" y="428" class="b" font-size="18" fill="#ffffff"><tspan fill="#ffe66b">22</tspan> repos   <tspan fill="#7cf2c2">173</tspan> commits   <tspan fill="#b9c6ff">3y 84d</tspan> played</text>
+<text x="412" y="428" class="b" font-size="18" fill="#ffffff"><tspan fill="#ffe66b">22</tspan> repos   <tspan fill="#7cf2c2">173</tspan> commits   <tspan fill="#b9c6ff">3y 86d</tspan> played</text>
 </g>
 <text x="594" y="492" text-anchor="middle" class="b" font-size="19" fill="#ffffff">play it at <tspan text-decoration="underline">lakshya-maheshwari.vercel.app</tspan></text>
 </svg>
